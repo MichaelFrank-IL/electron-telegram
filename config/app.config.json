@@ -1,0 +1,20 @@
+{
+  "app": {
+    "title": "Telegram",
+    "backgroundColor": "#17212b",
+    "window": {
+      "width": 1100,
+      "height": 750,
+      "minWidth": 800,
+      "minHeight": 600
+    }
+  },
+  "telegram": {
+    "dialogsPageSize": 50,
+    "messagesPageSize": 40
+  },
+  "paths": {
+    "sessionFile": "session.json",
+    "downloadsDir": "downloads"
+  }
+}

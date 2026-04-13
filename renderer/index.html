@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Telegram</title>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <div id="titlebar">
+    <span id="titlebar-title">Telegram</span>
+    <div id="titlebar-controls">
+      <button id="btn-min">&#8211;</button>
+      <button id="btn-max">&#9633;</button>
+      <button id="btn-close">&#10005;</button>
+    </div>
+  </div>
+
+  <div id="app">
+    <!-- Login screen -->
+    <div id="screen-login" class="screen active">
+      <div class="login-box">
+        <div class="login-logo">✈</div>
+        <h1>Telegram</h1>
+        <p class="subtitle">Sign in to your account</p>
+
+        <div id="step-phone">
+          <input id="input-phone" type="tel" placeholder="+1 234 567 8900" />
+          <button id="btn-send-phone">Send Code</button>
+        </div>
+
+        <div id="step-code" class="hidden">
+          <p class="hint">Enter the code Telegram sent to your phone</p>
+          <input id="input-code" type="text" placeholder="12345" maxlength="6" />
+          <button id="btn-send-code">Verify</button>
+        </div>
+
+        <div id="step-password" class="hidden">
+          <p class="hint">Enter your 2FA password</p>
+          <input id="input-password" type="password" placeholder="Password" />
+          <button id="btn-send-password">Sign In</button>
+        </div>
+
+        <div id="login-error" class="error hidden"></div>
+        <div id="login-spinner" class="spinner hidden"></div>
+      </div>
+    </div>
+
+    <!-- Main app screen -->
+    <div id="screen-main" class="screen hidden">
+      <div id="sidebar">
+        <div id="sidebar-header">
+          <span>Chats</span>
+        </div>
+        <div id="dialog-list"></div>
+      </div>
+
+      <div id="chat-area">
+        <div id="chat-placeholder">
+          <div class="placeholder-icon">✈</div>
+          <p>Select a chat to start reading</p>
+        </div>
+
+        <div id="chat-view" class="hidden">
+          <div id="chat-header">
+            <button id="btn-thread-back" class="hidden" title="Back to channel">&#8592;</button>
+            <div id="chat-header-copy">
+              <span id="chat-name"></span>
+              <span id="chat-subtitle" class="hidden"></span>
+            </div>
+          </div>
+          <div id="thread-context" class="hidden"></div>
+          <div id="messages-list"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

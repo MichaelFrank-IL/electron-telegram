@@ -1,0 +1,5 @@
+node_modules/
+config/secrets.local.json
+.env
+session.json
+downloads/

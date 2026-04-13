@@ -1,0 +1,19 @@
+{
+  "name": "electron-telegram",
+  "version": "1.0.0",
+  "description": "Local Telegram client built with Electron and GramJS",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev"
+  },
+  "dependencies": {
+    "telegram": "^2.26.0",
+    "input": "^1.0.1"
+  },
+  "devDependencies": {
+    "electron": "^28.0.0"
+  },
+  "author": "",
+  "license": "MIT"
+}
